@@ -30,7 +30,7 @@ deployment = [
     # serve.py / demo.py / management-UI backend
     "openai>=2.46.0,<3",
     "requests>=2.34.2",
-    "python-dotenv>=1.2.4",
+    "python-dotenv>=1.2.5",
     "prisma==0.15.0",
 ]
 
